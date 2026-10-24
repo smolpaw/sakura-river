@@ -45,4 +45,5 @@ There are no automated tests: look at the scene with `pnpm dev`, or capture it h
 ## Publishing
 
 - Pushing to `main` publishes to https://smolpaw.github.io/sakura-river/ (`.github/workflows/pages.yml`) unless the scene fails to start headless on SwiftShader; run that check first: `pnpm build && node bench/check-dist.mjs` (~2 min).
+- Work lands as commits on `main`, pushed once that check passes; publishing the site needs no say-so.
 - Don't publish anything to claude.ai (owner decision).
